@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boladanial2008-collab.github.io/Daniallo_perfume/sitemap.xml
